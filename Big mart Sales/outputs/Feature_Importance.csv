@@ -1,0 +1,48 @@
+Feature,Importance
+numerical__Item_MRP,0.5444754183035715
+categorical__Outlet_Type_Grocery Store,0.2997171506137282
+categorical__Outlet_Identifier_OUT027,0.0722910419076193
+categorical__Outlet_Type_Supermarket Type3,0.0716664369548206
+categorical__Outlet_Type_Supermarket Type1,0.007497393937299058
+numerical__Item_Visibility_MeanRatio,0.0025817767465723487
+numerical__Outlet_Establishment_Year,0.0006347158420701599
+categorical__Outlet_Identifier_OUT018,0.00042222587446273885
+categorical__Item_Type_Fruits and Vegetables,0.00028845178999169896
+numerical__Item_Weight,0.00020127391384238666
+categorical__Item_Category_Food,0.00011827878016598556
+numerical__Item_Visibility,0.00010583533585607757
+categorical__Item_Fat_Content_Regular,0.0
+categorical__Item_Fat_Content_Non-Edible,0.0
+categorical__Item_Fat_Content_Low Fat,0.0
+categorical__Item_Type_Frozen Foods,0.0
+categorical__Item_Type_Dairy,0.0
+categorical__Item_Type_Canned,0.0
+categorical__Item_Type_Breakfast,0.0
+categorical__Item_Type_Baking Goods,0.0
+categorical__Item_Type_Breads,0.0
+categorical__Item_Type_Hard Drinks,0.0
+categorical__Item_Type_Health and Hygiene,0.0
+categorical__Item_Type_Soft Drinks,0.0
+categorical__Item_Type_Snack Foods,0.0
+categorical__Item_Type_Starchy Foods,0.0
+categorical__Outlet_Identifier_OUT010,0.0
+categorical__Item_Type_Others,0.0
+categorical__Item_Type_Seafood,0.0
+categorical__Item_Type_Household,0.0
+categorical__Item_Type_Meat,0.0
+categorical__Outlet_Identifier_OUT035,0.0
+categorical__Outlet_Identifier_OUT019,0.0
+categorical__Outlet_Identifier_OUT013,0.0
+categorical__Outlet_Identifier_OUT017,0.0
+categorical__Outlet_Identifier_OUT045,0.0
+categorical__Outlet_Identifier_OUT046,0.0
+categorical__Outlet_Identifier_OUT049,0.0
+categorical__Outlet_Size_High,0.0
+categorical__Outlet_Location_Type_Tier 2,0.0
+categorical__Outlet_Location_Type_Tier 1,0.0
+categorical__Outlet_Size_Small,0.0
+categorical__Outlet_Size_Medium,0.0
+categorical__Outlet_Type_Supermarket Type2,0.0
+categorical__Outlet_Location_Type_Tier 3,0.0
+categorical__Item_Category_Drinks,0.0
+categorical__Item_Category_Non-Consumable,0.0

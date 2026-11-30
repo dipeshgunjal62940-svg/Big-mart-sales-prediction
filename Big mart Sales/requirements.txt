@@ -1,0 +1,12 @@
+﻿# Big Mart Sales Prediction - Dependencies
+
+numpy==2.5.1
+pandas==3.0.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+
+# Jupyter Notebook Environment
+jupyter==1.1.1
+ipykernel==7.4.0
